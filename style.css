@@ -1,0 +1,6 @@
+body { margin: 0; font: 18px/1.6 system-ui, sans-serif; background: #8fd3ff; color: #17121f; }
+main { max-width: 720px; margin: 40px auto; padding: 32px; background: #fff; border: 6px solid #17121f; border-radius: 22px; box-shadow: 0 10px 0 #17121f; }
+h1 { font-size: 40px; margin: 0 0 8px; }
+h2 { margin-top: 28px; }
+a { color: #1686ee; }
+.tag { display: inline-block; background: #ffe23d; padding: 4px 12px; border-radius: 10px; font-weight: 800; }
